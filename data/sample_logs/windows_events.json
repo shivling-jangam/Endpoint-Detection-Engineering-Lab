@@ -1,0 +1,90 @@
+[
+  {
+    "event_id": 1,
+    "source": "Sysmon",
+    "timestamp": "2026-12-20T09:15:00Z",
+    "computer": "WIN-ENDPOINT-01",
+    "user": "CORP\\analyst",
+    "process_name": "explorer.exe",
+    "command_line": "C:\\Windows\\explorer.exe",
+    "parent_process": "userinit.exe",
+    "process_id": 1024,
+    "simulation": true
+  },
+  {
+    "event_id": 1,
+    "source": "Sysmon",
+    "timestamp": "2026-12-20T09:20:00Z",
+    "computer": "WIN-ENDPOINT-01",
+    "user": "CORP\\user01",
+    "process_name": "powershell.exe",
+    "command_line": "powershell.exe -EncodedCommand UABvAHcAZQByAFMAaABlAGwAbA==",
+    "parent_process": "winword.exe",
+    "process_id": 2048,
+    "simulation": true
+  },
+  {
+    "event_id": 3,
+    "source": "Sysmon",
+    "timestamp": "2026-12-20T09:21:00Z",
+    "computer": "WIN-ENDPOINT-01",
+    "user": "CORP\\user01",
+    "process_name": "powershell.exe",
+    "destination_ip": "203.0.113.50",
+    "destination_port": 443,
+    "protocol": "tcp",
+    "simulation": true
+  },
+  {
+    "event_id": 4625,
+    "source": "Windows-Security",
+    "timestamp": "2026-12-20T09:30:00Z",
+    "computer": "WIN-ENDPOINT-02",
+    "user": "CORP\\admin",
+    "source_ip": "192.0.2.25",
+    "logon_type": 3,
+    "status": "0xC000006D",
+    "simulation": true
+  },
+  {
+    "event_id": 4625,
+    "source": "Windows-Security",
+    "timestamp": "2026-12-20T09:31:00Z",
+    "computer": "WIN-ENDPOINT-02",
+    "user": "CORP\\admin",
+    "source_ip": "192.0.2.25",
+    "logon_type": 3,
+    "status": "0xC000006D",
+    "simulation": true
+  },
+  {
+    "event_id": 4625,
+    "source": "Windows-Security",
+    "timestamp": "2026-12-20T09:32:00Z",
+    "computer": "WIN-ENDPOINT-02",
+    "user": "CORP\\admin",
+    "source_ip": "192.0.2.25",
+    "logon_type": 3,
+    "status": "0xC000006D",
+    "simulation": true
+  },
+  {
+    "event_id": 4720,
+    "source": "Windows-Security",
+    "timestamp": "2026-12-20T09:40:00Z",
+    "computer": "WIN-ENDPOINT-02",
+    "user": "CORP\\helpdesk",
+    "target_user": "CORP\\temp-support",
+    "simulation": true
+  },
+  {
+    "event_id": 4732,
+    "source": "Windows-Security",
+    "timestamp": "2026-12-20T09:45:00Z",
+    "computer": "WIN-ENDPOINT-02",
+    "user": "CORP\\helpdesk",
+    "target_user": "CORP\\temp-support",
+    "group_name": "Administrators",
+    "simulation": true
+  }
+]

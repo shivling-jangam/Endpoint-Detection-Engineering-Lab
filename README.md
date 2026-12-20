@@ -1,4 +1,9 @@
-# 🛡️ Endpoint Detection Engineering Lab
+# 🛡️ Endpoint Detection Engineering Lab  
+## 🚀 Live Demo
+
+**[Open Endpoint Detection Engineering Lab](https://endpoint-detection-engineering-lab-puzusvzxwhqnz3vpmzky8f.streamlit.app)**
+
+Explore the interactive endpoint security dashboard, detection alerts, investigation details, and automated reports.
 
 A Python-based endpoint detection and threat hunting project that analyzes synthetic Windows security telemetry, identifies suspicious activity, generates security alerts, and produces investigation reports through an interactive Streamlit dashboard.
 

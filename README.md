@@ -69,3 +69,13 @@ Alert Investigation
 ## 🔍 Detection Rules
 
 | Rule ID | Detection | Severity | MITRE ATT&
+
+
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
